@@ -1,0 +1,298 @@
+.coreFunctionality {
+  width: 100%;
+  background-color: var(--black);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  padding: 5rem 5rem 4.062rem;
+  box-sizing: border-box;
+  position: relative;
+  isolation: isolate;
+  gap: 2.062rem;
+  max-width: 100%;
+}
+.graphicLayer {
+  width: 34.8rem;
+  height: 34.8rem;
+  position: absolute;
+  margin: 0 !important;
+  top: 10.013rem;
+  left: 3.638rem;
+  filter: blur(200px);
+  border-radius: 50%;
+  background: linear-gradient(
+    103.43deg,
+    rgba(0, 180, 253, 0.1),
+    rgba(0, 58, 206, 0.1)
+  );
+  flex-shrink: 0;
+}
+.getYourselfUpToSpeedOnAlParent,
+.highlightField {
+  display: flex;
+  align-items: flex-start;
+  max-width: 100%;
+}
+.highlightField {
+  width: 100%;
+  justify-content: space-between;
+  gap: 1.25rem;
+  flex-shrink: 0;
+  text-align: left;
+  font-size: 2.313rem;
+  color: var(--white);
+  font-family: Archivo;
+}
+.getYourselfUpToSpeedOnAlParent {
+  flex-direction: column;
+  gap: 3rem;
+}
+.getYourselfUpToSpeed {
+  margin: 0;
+  width: 28.956rem;
+  position: relative;
+  display: inline-block;
+}
+.frameChild {
+  padding: 0.937rem 3.687rem;
+}
+.articleCluster,
+.digitalFlow {
+  overflow: hidden;
+  display: flex;
+  box-sizing: border-box;
+}
+.digitalFlow {
+  border-radius: 18px;
+  background-color: #01141b;
+  align-items: flex-end;
+  padding: 1.593rem 1.5rem;
+  gap: 2.056rem;
+  min-width: 41.875rem;
+  max-width: 100%;
+  font-size: 0.75rem;
+  color: #2490bb;
+}
+.articleCluster {
+  border-radius: 8px;
+  background-color: #07193c;
+  align-items: flex-start;
+  padding: 1.525rem 1.125rem;
+  min-width: 18.438rem;
+}
+.contentGrid {
+  width: 16.075rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-content: center;
+  gap: 1.5rem 3.937rem;
+}
+.visualResourceIcon {
+  height: 6.069rem;
+  width: 6.063rem;
+  position: relative;
+}
+.articleSpotlightWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: 0 0 0.781rem;
+}
+.articleSpotlight,
+.visualHolder {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3.256rem;
+}
+.visualHolder {
+  gap: 0.687rem;
+  z-index: 2;
+}
+.gettingStarted {
+  position: relative;
+  line-height: 130%;
+  text-transform: uppercase;
+  font-family: "Chivo Mono Medium";
+  opacity: 0.8;
+}
+.howToTransition {
+  margin: 0;
+  width: 18.069rem;
+  position: relative;
+  color: var(--white);
+  display: inline-block;
+}
+.leadershipReference {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.875rem;
+  font-size: 0.875rem;
+  color: #64a8c4;
+}
+.davidGrohl {
+  position: relative;
+  line-height: 130%;
+  opacity: 0.8;
+}
+.articleSpotlightChild {
+  padding: 0.625rem 6.937rem;
+  z-index: 1;
+}
+.engagingStories {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1.125rem;
+  max-width: 100%;
+  flex-shrink: 0;
+  text-align: left;
+  font-size: 0.75rem;
+  color: #2490bb;
+  font-family: Archivo;
+}
+.instructionalLayout,
+.instructionalLayoutParent {
+  display: flex;
+  align-items: flex-start;
+  max-width: 100%;
+}
+.instructionalLayoutParent {
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: 1.812rem;
+}
+.instructionalLayout {
+  height: 19.875rem;
+  width: 20.031rem;
+  border-radius: 18px;
+  background-color: #01141b;
+  overflow: hidden;
+  flex-shrink: 0;
+  flex-direction: column;
+  padding: 2.375rem 1rem 2rem;
+  box-sizing: border-box;
+  gap: 3.75rem;
+}
+.instructionalLayoutInner {
+  display: flex;
+  align-items: flex-start;
+  padding: 0 0.937rem 0 0.812rem;
+}
+.gettingStartedParent {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.687rem;
+}
+.howToTransition2 {
+  margin: 0;
+  width: 16.194rem;
+  position: relative;
+  color: var(--white);
+  display: inline-block;
+}
+.instructionalLayoutChild {
+  padding: 0.625rem 6.937rem;
+}
+@media screen and (max-width: 1350px) {
+  .coreFunctionality {
+    height: auto;
+  }
+  .highlightField {
+    flex-wrap: wrap;
+    gap: 1.25rem;
+  }
+  .digitalFlow,
+  .getYourselfUpToSpeedOnAlParent {
+    flex: 1;
+  }
+}
+@media screen and (max-width: 1125px) {
+  .coreFunctionality {
+    padding-top: 3.25rem;
+    padding-bottom: 2.625rem;
+    box-sizing: border-box;
+  }
+  .digitalFlow {
+    min-width: 100%;
+  }
+}
+@media screen and (max-width: 800px) {
+  .coreFunctionality {
+    gap: 1.5rem;
+    padding: 2.5rem 1.5rem 2rem;
+    box-sizing: border-box;
+    align-items: stretch;
+  }
+  .getYourselfUpToSpeedOnAlParent {
+    min-width: 100%;
+  }
+  .getYourselfUpToSpeed {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+    width: 100%;
+  }
+  .highlightField {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .digitalFlow {
+    gap: 1rem;
+    flex-wrap: wrap;
+    min-width: unset;
+    width: 100%;
+  }
+  .articleCluster {
+    flex: 1;
+    min-width: unset;
+  }
+  .articleSpotlightWrapper {
+    flex: 1;
+  }
+  .instructionalLayoutParent {
+    width: 100%;
+  }
+  .instructionalLayout {
+    flex: 1;
+    min-width: unset;
+    width: auto;
+  }
+}
+@media screen and (max-width: 450px) {
+  .coreFunctionality {
+    padding: 1.5rem 1rem 1.5rem;
+    box-sizing: border-box;
+  }
+  .getYourselfUpToSpeedOnAlParent {
+    gap: 1.5rem;
+  }
+  .getYourselfUpToSpeed {
+    font-size: 1.375rem;
+    line-height: 1.688rem;
+  }
+  .contentGrid {
+    gap: 1.938rem;
+  }
+  .articleSpotlight {
+    gap: 1.625rem;
+  }
+  .howToTransition {
+    font-size: 1.375rem;
+    line-height: 1.625rem;
+  }
+  .instructionalLayout {
+    gap: 1.875rem;
+  }
+  .howToTransition2 {
+    font-size: 1.375rem;
+    line-height: 1.625rem;
+  }
+}
+
+
+

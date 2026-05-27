@@ -1,0 +1,192 @@
+.nav {
+  width: 13.113rem;
+  height: 2.688rem;
+  display: flex;
+  align-items: flex-end;
+  padding: 0 0.775rem 0.425rem 0.806rem;
+  box-sizing: border-box;
+  position: relative;
+  isolation: isolate;
+  gap: 1.718rem;
+  flex-shrink: 0;
+  z-index: 1;
+  text-align: left;
+  font-size: 0.469rem;
+  color: var(--shape);
+  font-family: Gilroy-Medium;
+}
+.circleSign,
+.navChild {
+  height: 100%;
+  position: absolute;
+  margin: 0 !important;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  backdrop-filter: blur(43px);
+  flex-shrink: 0;
+}
+.circleSign {
+  width: 2.688rem;
+  border-radius: 50%;
+  background: radial-gradient(
+    45.63% 45.63%at 50% 50%,
+    rgba(182, 239, 17, 0),
+    rgba(182, 239, 17, 0)
+  );
+  z-index: 0;
+}
+.navChild {
+  width: 100%;
+  right: 0;
+  border-radius: 16.14px 16.14px 0 0;
+  background-color: rgba(231, 231, 231, 0.8);
+  z-index: 1;
+}
+.utilityPane {
+  height: 2.263rem;
+  width: 1.313rem;
+  position: relative;
+  z-index: 6;
+  flex-shrink: 0;
+}
+.originAccess,
+.originAccessParent {
+  display: flex;
+  align-items: flex-start;
+}
+.originAccessParent {
+  position: absolute;
+  top: 0.438rem;
+  left: 0;
+  width: 1.313rem;
+  height: 1.825rem;
+  flex-direction: column;
+  gap: 0.268rem;
+}
+.originAccess {
+  width: 1.044rem;
+  height: 0.806rem;
+  padding: 0 0 0 0.237rem;
+  box-sizing: border-box;
+}
+.home,
+.homeButton1Icon {
+  height: 0.806rem;
+  width: 0.806rem;
+  position: relative;
+}
+.home {
+  width: 1.313rem;
+  height: 0.75rem;
+  line-height: 0.738rem;
+  display: inline-block;
+}
+.utilityPaneChild {
+  position: absolute;
+  top: 0;
+  left: 0.031rem;
+  border-radius: 12.9px;
+  background-color: #081e69;
+  width: 1.244rem;
+  height: 0.05rem;
+}
+.creditCard11Wrapper,
+.frameParent {
+  display: flex;
+  align-items: flex-start;
+}
+.frameParent {
+  height: 1.825rem;
+  width: 1.125rem;
+  flex-direction: column;
+  gap: 0.268rem;
+  z-index: 3;
+  flex-shrink: 0;
+}
+.creditCard11Wrapper {
+  width: 0.975rem;
+  height: 0.806rem;
+  padding: 0 0 0 0.168rem;
+  box-sizing: border-box;
+  z-index: 2;
+}
+.card,
+.creditCard11Icon {
+  height: 0.806rem;
+  width: 0.806rem;
+  position: relative;
+}
+.card {
+  width: 1.125rem;
+  height: 0.75rem;
+  line-height: 0.738rem;
+  display: inline-block;
+  z-index: 1;
+}
+.frameGroup,
+.swap1Wrapper {
+  display: flex;
+  align-items: flex-start;
+}
+.frameGroup {
+  height: 1.825rem;
+  width: 2.563rem;
+  flex-direction: column;
+  gap: 0.268rem;
+  z-index: 4;
+  flex-shrink: 0;
+}
+.swap1Wrapper {
+  width: 1.644rem;
+  height: 0.806rem;
+  padding: 0 0 0 0.837rem;
+  box-sizing: border-box;
+  z-index: 2;
+}
+.swap1Icon,
+.transaction {
+  height: 0.806rem;
+  width: 0.806rem;
+  position: relative;
+}
+.transaction {
+  width: 2.563rem;
+  height: 0.75rem;
+  line-height: 0.738rem;
+  display: inline-block;
+  z-index: 1;
+}
+.frameContainer,
+.user11Wrapper {
+  display: flex;
+  align-items: flex-start;
+}
+.frameContainer {
+  height: 1.825rem;
+  width: 1.375rem;
+  flex-direction: column;
+  gap: 0.268rem;
+  z-index: 4;
+  flex-shrink: 0;
+}
+.user11Wrapper {
+  width: 1.075rem;
+  height: 0.806rem;
+  padding: 0 0 0 0.268rem;
+  box-sizing: border-box;
+  z-index: 2;
+}
+.profile,
+.user11Icon {
+  height: 0.806rem;
+  width: 0.806rem;
+  position: relative;
+}
+.profile {
+  width: 1.375rem;
+  height: 0.75rem;
+  line-height: 0.738rem;
+  display: inline-block;
+  z-index: 1;
+}

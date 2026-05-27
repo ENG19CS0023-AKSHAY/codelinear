@@ -1,0 +1,31 @@
+.vectorParent {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  text-align: left;
+  font-size: 2.938rem;
+  color: var(--black);
+  font-family: Archivo;
+}
+.vectorIcon {
+  height: 3.625rem;
+  width: 3.625rem;
+  position: relative;
+}
+.n7 {
+  background: var(--sky);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.n7,
+.say {
+  margin: 0;
+  position: relative;
+}
+.httpslottiefilescomanimatIcon {
+  height: 4.125rem;
+  width: 5.819rem;
+  position: relative;
+  object-fit: contain;
+}
+

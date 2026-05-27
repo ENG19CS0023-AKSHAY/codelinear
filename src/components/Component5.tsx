@@ -1,0 +1,30 @@
+import { FunctionComponent, type CSSProperties } from "react";
+import { Box } from "@mui/material";
+import styles from "./Component5.module.css";
+
+export type Component5Type = {
+  className?: string;
+
+  /** Variant props */
+  property1?: string;
+};
+
+const Component5: FunctionComponent<Component5Type> = ({
+  className = "",
+  property1 = "Frame 61",
+}) => {
+  return (
+    <Box
+      className={[styles.component5, className].join(" ")}
+      data-property1={property1}
+    >
+      <Box className={styles.visualDetails}>
+        <div className={styles.viewAll}>view all</div>
+        <img className={styles.icon} alt="" src="/3.svg" />
+      </Box>
+      <Box className={styles.component5Child} />
+    </Box>
+  );
+};
+
+export default Component5;

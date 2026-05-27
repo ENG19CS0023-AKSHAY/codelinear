@@ -1,0 +1,370 @@
+/* ── Root layout ── */
+.root {
+  width: 100%;
+  position: relative;
+  overflow-x: hidden;
+  line-height: normal;
+  letter-spacing: normal;
+}
+
+/* ── Fixed header ── */
+.panelStructure {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding: 0.75rem 1.5rem;
+  box-sizing: border-box;
+  text-align: left;
+  font-size: 1.5rem;
+  color: var(--white);
+  font-family: Archivo;
+}
+
+.essentialLinks {
+  display: flex;
+  align-items: center;
+  backdrop-filter: blur(15px);
+  border-radius: 12px;
+  background-color: rgba(47, 47, 47, 0.7);
+  overflow: hidden;
+  padding: 0.562rem 1.25rem;
+  gap: 0;
+  justify-content: space-between;
+}
+
+.n7 {
+  margin: 0;
+  position: relative;
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.actionPoint {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+.navigateChoices {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  font-family: "Chivo Mono Medium";
+  font-size: 0.75rem;
+  color: var(--white);
+}
+
+.quickNav {
+  color: var(--white);
+  text-decoration: none;
+  font-family: "Chivo Mono Medium";
+  font-size: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+.quickNav:hover { opacity: 0.8; }
+
+.quickNav3 {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.aboutUs {
+  line-height: 130%;
+  text-transform: uppercase;
+  color: var(--white);
+  text-decoration: none;
+  font-family: "Chivo Mono Medium";
+  font-size: 0.75rem;
+}
+.aboutUs:hover { opacity: 0.8; }
+
+.icon {
+  height: 0.856rem;
+  width: 0.856rem;
+  object-fit: contain;
+  display: none;
+}
+
+/* Hamburger — hidden on desktop */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  cursor: pointer;
+  padding: 0.25rem;
+  background: none;
+  border: none;
+  flex-shrink: 0;
+  min-width: 44px;
+  min-height: 44px;
+}
+.hamburger span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: var(--white);
+  border-radius: 2px;
+  transition: transform 0.3s, opacity 0.3s;
+}
+/* Animated X state */
+.spanOpen1 { transform: translateY(7px) rotate(45deg); }
+.spanOpen2 { opacity: 0; }
+.spanOpen3 { transform: translateY(-7px) rotate(-45deg); }
+
+/* Mobile dropdown menu */
+.mobileMenu {
+  display: flex;
+  flex-direction: column;
+  background: rgba(20, 20, 30, 0.97);
+  backdrop-filter: blur(15px);
+  border-radius: 12px;
+  margin-top: 0.5rem;
+  padding: 0.5rem 0;
+  gap: 0;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+.mobileMenu a,
+.mobileMenu button {
+  color: var(--white);
+  text-decoration: none;
+  font-family: "Chivo Mono Medium";
+  font-size: 0.95rem;
+  padding: 0.875rem 1.25rem;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  display: block;
+  background: none;
+  border-left: none;
+  border-right: none;
+  border-top: none;
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+}
+.mobileMenu a:last-child,
+.mobileMenu button:last-child {
+  border-bottom: none;
+}
+.mobileMenu a:hover,
+.mobileMenu button:hover {
+  background: rgba(255,255,255,0.05);
+}
+
+/* ── Main content — push below fixed header ── */
+.products {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+  overflow-x: hidden;
+  padding-top: 4rem; /* space for fixed header */
+}
+
+/* ── CB7 CTA section ── */
+.productsContainer {
+  width: 100%;
+  background-color: var(--black);
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  padding: 7.937rem 5rem;
+  box-sizing: border-box;
+}
+
+.cb7Parent {
+  width: 100%;
+  max-width: 79.938rem;
+  border-radius: 27px;
+  background: linear-gradient(99.21deg, #031e2a, var(--black) 63.08%);
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  padding: 7.018rem 4rem 7.043rem 4.062rem;
+  box-sizing: border-box;
+  position: relative;
+  isolation: isolate;
+  gap: 5.262rem;
+}
+
+.cb7 {
+  margin: 0 !important;
+  height: 42.938rem;
+  width: 71.313rem;
+  position: absolute;
+  top: -10.044rem;
+  right: -5.35rem;
+  display: inline-block;
+  -webkit-text-stroke: 1.6px #02171f;
+  paint-order: stroke fill;
+  opacity: 0.5;
+  flex-shrink: 0;
+  font-size: 35.788rem;
+  color: transparent;
+  font-family: Archivo;
+}
+
+.paperlessBanking {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2rem;
+  z-index: 1;
+  flex-shrink: 0;
+  text-align: left;
+  font-size: 3.313rem;
+  color: var(--white);
+  font-family: Archivo;
+}
+
+.takeTheFull {
+  margin: 0;
+  width: min(37.988rem, 100%);
+  position: relative;
+  display: inline-block;
+}
+
+.cb7HelpsYour {
+  width: min(28.931rem, 100%);
+  font-size: 1rem;
+  line-height: 130%;
+  opacity: 0.8;
+  position: relative;
+  display: inline-block;
+}
+
+.functions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+
+.benefits {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+}
+
+.benefitsChild { padding: 0.937rem 3.687rem; }
+.benefitsItem  { padding: 0.937rem 3.187rem; }
+
+/* ── Contact / CTA section ── */
+.footerContact {
+  width: 100%;
+  background-color: var(--black);
+  overflow: hidden;
+  display: flex;
+  align-items: flex-start;
+  padding: 3.562rem 5rem;
+  box-sizing: border-box;
+  gap: 8rem;
+  text-align: left;
+  font-size: 3.313rem;
+  color: var(--white);
+  font-family: Archivo;
+}
+
+.institutionNote {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2rem;
+  flex: 1;
+}
+
+.cb7HelpsYour2 {
+  width: 100%;
+  max-width: 28.931rem;
+  position: relative;
+  font-size: 1rem;
+  line-height: 130%;
+  display: inline-block;
+  opacity: 0.7;
+}
+
+.directionArea {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 4.781rem 0 0;
+  flex-shrink: 0;
+}
+
+.generalContact {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+}
+
+/* ── Responsive ── */
+@media screen and (max-width: 1024px) {
+  .panelStructure {
+    padding: 0.75rem 1rem;
+  }
+  .actionPoint {
+    gap: 1.5rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  /* Show hamburger, hide desktop nav */
+  .hamburger { display: flex; }
+  .actionPoint { display: none; }
+
+  .productsContainer {
+    padding: 4rem 1.5rem;
+  }
+  .cb7Parent {
+    flex-direction: column;
+    padding: 3rem 1.5rem;
+    gap: 2rem;
+    align-items: flex-start;
+  }
+  .paperlessBanking {
+    font-size: 2.25rem;
+  }
+  .footerContact {
+    flex-direction: column;
+    gap: 2rem;
+    padding: 3rem 1.5rem;
+  }
+  .directionArea {
+    padding: 0;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .products {
+    padding-top: 3.5rem;
+  }
+  .productsContainer {
+    padding: 2.5rem 1rem;
+  }
+  .cb7Parent {
+    padding: 2rem 1rem;
+  }
+  .paperlessBanking {
+    font-size: 1.75rem;
+  }
+  .takeTheFull {
+    font-size: 1.75rem;
+  }
+  .benefits {
+    gap: 1rem;
+  }
+  .footerContact {
+    padding: 2rem 1rem;
+  }
+}
+

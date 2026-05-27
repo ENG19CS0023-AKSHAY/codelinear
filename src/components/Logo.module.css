@@ -1,0 +1,45 @@
+.root {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.287rem;
+  text-align: left;
+  font-size: 0.863rem;
+  color: #586e84;
+  font-family: Roboto;
+}
+.root[data-name="SmartFinder"] .vectorIcon {
+  width: 1.194rem;
+}
+.root[data-name="Zoomerr"] .vectorIcon {
+  width: 1.15rem;
+}
+.root[data-name="ArtVenue"] .vectorIcon {
+  width: 2.006rem;
+}
+.root[data-name="Kontrastr"] .vectorIcon {
+  height: 1.05rem;
+  width: 0.856rem;
+}
+.root[data-name="Waves"] .vectorIcon {
+  width: 0.756rem;
+}
+.root[data-name="ArtVenue"] .shells,
+.root[data-name="Kontrastr"] .shells,
+.root[data-name="SmartFinder"] .shells,
+.root[data-name="Zoomerr"] .shells {
+  font-weight: 700;
+}
+.root[data-name="Waves"] .shells {
+  font-size: 0.644rem;
+  line-height: unset;
+  font-family: unset;
+}
+.vectorIcon {
+  height: 1.15rem;
+  width: 1.094rem;
+}
+.shells,
+.vectorIcon {
+  position: relative;
+}

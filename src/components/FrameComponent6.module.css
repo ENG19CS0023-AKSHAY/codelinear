@@ -1,0 +1,140 @@
+.cb7Parent {
+  width: 100%;
+  background-color: var(--black);
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  padding: 5.012rem 5rem 4.837rem;
+  box-sizing: border-box;
+  position: relative;
+  isolation: isolate;
+  gap: 14.95rem;
+  text-align: left;
+  font-size: 35.788rem;
+  color: transparent;
+  font-family: Archivo;
+}
+.cb7 {
+  margin: 0 !important;
+  height: 42.938rem;
+  width: 71.313rem;
+  position: absolute;
+  top: -0.137rem;
+  left: -10.206rem;
+  display: inline-block;
+  -webkit-text-stroke: 1.6px #02171f;
+  paint-order: stroke fill;
+  opacity: 0.5;
+  flex-shrink: 0;
+}
+.frameParent,
+.frameWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.frameWrapper {
+  height: 24.044rem;
+  flex-shrink: 0;
+  text-align: left;
+  font-size: 3.313rem;
+  color: var(--white);
+  font-family: Archivo;
+}
+.frameParent {
+  height: 19.25rem;
+  gap: 1rem;
+}
+.aCompleteCloudBasedCoreBaParent,
+.frameGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2.25rem;
+}
+.aCompleteCloudBasedCoreBaParent {
+  gap: 1rem;
+}
+.aCompleteCloudBased,
+.fasterTimeTo {
+  position: relative;
+  display: inline-block;
+}
+.aCompleteCloudBased {
+  margin: 0;
+  width: min(37.988rem, 100%);
+}
+.fasterTimeTo {
+  width: 20.45rem;
+  font-size: 1rem;
+  line-height: 130%;
+  opacity: 0.8;
+}
+.frameChild {
+  padding: 0.937rem 3.187rem;
+}
+.frameItem {
+  height: 28.838rem;
+  width: 40.731rem;
+  position: relative;
+  object-fit: contain;
+  z-index: 1;
+  flex-shrink: 0;
+}
+@media screen and (max-width: 1350px) {
+  .cb7Parent {
+    gap: 7.5rem;
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+    box-sizing: border-box;
+  }
+}
+@media screen and (max-width: 800px) {
+  .cb7Parent {
+    flex-direction: column;
+    gap: 2.5rem;
+    padding: 3rem 1.5rem;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+  .cb7 {
+    display: none;
+  }
+  .frameWrapper {
+    height: auto;
+    width: 100%;
+  }
+  .frameItem {
+    width: 100%;
+    height: auto;
+    max-width: 30rem;
+    align-self: center;
+  }
+  .fasterTimeTo {
+    width: 100%;
+  }
+  .frameGroup {
+    gap: 1.125rem;
+    width: 100%;
+  }
+  .aCompleteCloudBased {
+    font-size: 2.625rem;
+    line-height: 3.188rem;
+  }
+}
+@media screen and (max-width: 450px) {
+  .cb7Parent {
+    gap: 1.5rem;
+    padding: 2rem 1rem;
+  }
+  .aCompleteCloudBased {
+    font-size: 2rem;
+    line-height: 2.375rem;
+    width: 100%;
+  }
+}
+
+
+
+
+

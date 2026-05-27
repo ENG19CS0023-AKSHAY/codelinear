@@ -1,0 +1,36 @@
+.component2 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.162rem;
+  text-align: right;
+  font-size: 0.763rem;
+  color: var(--blue);
+  font-family: "Chivo Mono Medium";
+}
+.detailReference {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.275rem;
+}
+.readMore {
+  line-height: 130%;
+  text-transform: uppercase;
+}
+.icon,
+.readMore,
+.viewMore {
+  position: relative;
+}
+.icon {
+  height: 0.794rem;
+  width: 0.744rem;
+  object-fit: contain;
+}
+.viewMore {
+  width: 1.831rem;
+  height: 0.056rem;
+  border-top: 0.9px solid var(--blue);
+  box-sizing: border-box;
+}

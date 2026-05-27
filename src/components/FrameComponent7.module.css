@@ -1,0 +1,499 @@
+.instanceParent,
+.n7Parent {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 100%;
+}
+.instanceParent {
+  background-color: var(--White);
+  text-align: left;
+  font-size: 35.788rem;
+  color: transparent;
+  font-family: Archivo;
+}
+.n7Parent {
+  width: 100%;
+  height: auto;
+  background-color: var(--white);
+  overflow: hidden;
+  flex-shrink: 0;
+  padding: 6.25rem 5rem 7.225rem 5.062rem;
+  box-sizing: border-box;
+  position: relative;
+  isolation: isolate;
+  gap: 9.731rem;
+}
+.n7 {
+  margin: 0 !important;
+  width: 46.5rem;
+  height: 42.938rem;
+  position: absolute;
+  top: -4.169rem;
+  left: 17.313rem;
+  display: inline-block;
+  -webkit-text-stroke: 1.6px #e9f4f9;
+  paint-order: stroke fill;
+  opacity: 0.5;
+  flex-shrink: 0;
+}
+.frameChild {
+  width: 48.669rem;
+  height: 48.669rem;
+  top: 120.538rem;
+  left: -22.762rem;
+  filter: blur(100px);
+  border-radius: 50%;
+  background: linear-gradient(
+    100.92deg,
+    rgba(0, 208, 253, 0.1),
+    rgba(0, 21, 206, 0.1)
+  );
+}
+.frameChild,
+.frameInner,
+.frameItem,
+.h1,
+.vectorIcon {
+  position: absolute;
+  margin: 0 !important;
+  flex-shrink: 0;
+}
+.h1 {
+  width: 53.813rem;
+  height: 114.313rem;
+  top: 59.831rem;
+  left: 55.431rem;
+  display: inline-block;
+  opacity: 0.2;
+}
+.frameInner,
+.frameItem,
+.vectorIcon {
+  z-index: 1;
+}
+.vectorIcon {
+  width: 86.33%;
+  height: 47.04%;
+  top: 15.8%;
+  right: 66.67%;
+  bottom: 37.16%;
+  left: -53%;
+  max-width: 100%;
+  overflow: hidden;
+  max-height: 100%;
+}
+.frameInner,
+.frameItem {
+  filter: blur(100px);
+  border-radius: 50%;
+}
+.frameItem {
+  width: 36.619rem;
+  height: 36.619rem;
+  top: -16.306rem;
+  left: -5.369rem;
+  background: linear-gradient(
+    103.43deg,
+    rgba(253, 167, 0, 0.02),
+    rgba(206, 87, 0, 0.02)
+  );
+}
+.frameInner {
+  width: 48.669rem;
+  height: 48.669rem;
+  top: -5.725rem;
+  left: 41.331rem;
+  background: linear-gradient(
+    103.43deg,
+    rgba(253, 167, 0, 0.05),
+    rgba(206, 87, 0, 0.05)
+  );
+}
+.frameGroup,
+.frameParent {
+  display: flex;
+  align-items: flex-start;
+  gap: 6.375rem;
+  max-width: 100%;
+  flex-shrink: 0;
+}
+.frameGroup {
+  flex-direction: column;
+  gap: 1rem;
+  z-index: 2;
+  text-align: left;
+  font-size: 3.313rem;
+  color: var(--black);
+  font-family: Archivo;
+}
+.digitalBankingOutOfTheBoxParent,
+.frameContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2.25rem;
+}
+.digitalBankingOutOfTheBoxParent {
+  justify-content: center;
+  gap: 1rem;
+}
+.digitalBankingOutOfTheBox {
+  margin: 0;
+  width: 27.438rem;
+  position: relative;
+  display: inline-block;
+  opacity: 0.95;
+}
+.n7HelpsYour {
+  width: 23.688rem;
+  position: relative;
+  font-size: 1rem;
+  line-height: 130%;
+  display: inline-block;
+  opacity: 0.7;
+}
+.frameButton {
+  padding: 0.937rem 3.187rem;
+}
+.contentLayout,
+.platformSpace {
+  display: flex;
+  align-items: center;
+}
+.contentLayout {
+  flex-direction: column;
+  gap: 6.875rem;
+  flex-shrink: 0;
+  max-width: 100%;
+  z-index: 1;
+}
+.platformSpace {
+  padding: 0 1.187rem;
+  gap: 4.75rem;
+  text-align: left;
+  font-size: 1rem;
+  color: var(--black);
+  font-family: Archivo;
+}
+.itemListing,
+.itemListingParent {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.itemListingParent {
+  padding: 1.25rem 0;
+  gap: 2.687rem;
+}
+.itemListing {
+  gap: 1.5rem;
+}
+.presentationCard {
+  width: 16.813rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.312rem;
+}
+.presentationCardChild {
+  height: 1.963rem;
+  width: 1.875rem;
+  position: relative;
+  display: none;
+  flex-shrink: 0;
+}
+.noLegacyIt,
+.ourDigitalBanking {
+  position: relative;
+  line-height: 130%;
+}
+.noLegacyIt {
+  flex: 1;
+  font-weight: 500;
+  flex-shrink: 0;
+}
+.ourDigitalBanking {
+  width: 16.781rem;
+  display: inline-block;
+  opacity: 0.7;
+}
+.experienceWrapperParent {
+  width: 16.813rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+.experienceWrapper {
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  gap: 0.312rem;
+}
+.elementTrayIcon {
+  height: 1.963rem;
+  width: 1.875rem;
+  position: relative;
+}
+.adaptiveIntelligent,
+.ambientUserExperience,
+.cloudNativeWithLower {
+  flex: 1;
+  position: relative;
+  line-height: 130%;
+  font-weight: 500;
+  display: inline-block;
+  opacity: 0.7;
+  min-width: 9.063rem;
+}
+.ambientUserExperience,
+.cloudNativeWithLower {
+  min-width: 9.125rem;
+}
+.cloudNativeWithLower {
+  min-width: 9.5rem;
+}
+.iphone13Pro {
+  height: 33.931rem;
+  width: 16.769rem;
+  position: relative;
+  object-fit: cover;
+}
+.coreItem {
+  border-radius: 27px;
+  background: linear-gradient(99.21deg, #031e2a, var(--black) 63.08%);
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  padding: 7.018rem 4rem 7.043rem 4.062rem;
+  box-sizing: border-box;
+  position: relative;
+  isolation: isolate;
+  gap: 5.262rem;
+  max-width: 100%;
+  z-index: 1;
+  flex-shrink: 0;
+}
+.n72 {
+  margin: 0 !important;
+  height: 42.938rem;
+  width: 46.5rem;
+  position: absolute;
+  top: -10.044rem;
+  right: -5.35rem;
+  display: inline-block;
+  -webkit-text-stroke: 1.6px #02171f;
+  paint-order: stroke fill;
+  opacity: 0.5;
+  flex-shrink: 0;
+}
+.coreData {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2rem;
+  max-width: 100%;
+  z-index: 1;
+  flex-shrink: 0;
+  font-size: 3.313rem;
+  color: var(--white);
+}
+.n7HelpsYour2,
+.takeTheFull {
+  position: relative;
+  display: inline-block;
+}
+.takeTheFull {
+  margin: 0;
+  width: 37.988rem;
+}
+.n7HelpsYour2 {
+  width: 28.931rem;
+  font-size: 1rem;
+  line-height: 130%;
+  opacity: 0.7;
+}
+.interactRegion,
+.navigationBelt {
+  display: flex;
+  align-items: flex-start;
+}
+.interactRegion {
+  height: 7.831rem;
+  flex-direction: column;
+  max-width: 100%;
+  flex-shrink: 0;
+}
+.navigationBelt {
+  height: 3.063rem;
+  gap: 2.5rem;
+}
+.navigationBeltChild {
+  padding: 0.937rem 3.687rem;
+}
+@media screen and (max-width: 1350px) {
+  .n7Parent {
+    height: auto;
+    padding-top: 2.625rem;
+    padding-bottom: 3.063rem;
+    box-sizing: border-box;
+  }
+  .frameParent {
+    gap: 3.188rem;
+    flex-wrap: wrap;
+  }
+  .contentLayout,
+  .frameGroup {
+    flex: 1;
+  }
+  .coreItem {
+    flex-wrap: wrap;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    box-sizing: border-box;
+  }
+  .coreData,
+  .interactRegion {
+    flex: 1;
+  }
+}
+@media screen and (max-width: 1125px) {
+  .contentLayout,
+  .coreData {
+    min-width: 100%;
+  }
+}
+@media screen and (max-width: 800px) {
+  .n7Parent {
+    gap: 3rem;
+    padding: 2rem 1.5rem 2.5rem;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+  .n7 {
+    font-size: 10rem;
+    line-height: 12rem;
+    width: 100%;
+    left: 5%;
+  }
+  .h1 {
+    display: none;
+  }
+  .vectorIcon {
+    display: none;
+  }
+  .frameParent {
+    gap: 1.563rem;
+    flex-direction: column;
+  }
+  .frameGroup {
+    min-width: 100%;
+  }
+  .digitalBankingOutOfTheBox {
+    font-size: 2.625rem;
+    line-height: 3.188rem;
+    width: 100%;
+  }
+  .n7HelpsYour {
+    width: 100%;
+  }
+  .contentLayout {
+    gap: 3rem;
+    min-width: 100%;
+  }
+  .platformSpace {
+    gap: 1.5rem;
+    flex-wrap: wrap;
+  }
+  .iphone13Pro {
+    flex: 1;
+    min-width: 10rem;
+    max-width: 12rem;
+    height: auto;
+  }
+  .itemListingParent {
+    flex: 1;
+  }
+  .coreItem {
+    gap: 2rem;
+    padding: 3rem 1.5rem;
+    flex-direction: column;
+  }
+  .n72 {
+    font-size: 10rem;
+    line-height: 12rem;
+  }
+  .coreData {
+    gap: 1rem;
+    min-width: 100%;
+  }
+  .takeTheFull {
+    font-size: 2.625rem;
+    line-height: 3.188rem;
+    width: 100%;
+  }
+  .n7HelpsYour2 {
+    width: 100%;
+  }
+  .interactRegion {
+    height: auto;
+    min-width: 100%;
+  }
+  .navigationBelt {
+    flex-wrap: wrap;
+  }
+}
+@media screen and (max-width: 450px) {
+  .n7Parent {
+    gap: 2rem;
+    padding: 1.5rem 1rem 2rem;
+  }
+  .n7 {
+    font-size: 6rem;
+    line-height: 7.5rem;
+  }
+  .frameContainer {
+    gap: 1.125rem;
+  }
+  .digitalBankingOutOfTheBox {
+    font-size: 2rem;
+    line-height: 2.375rem;
+    width: 100%;
+  }
+  .contentLayout {
+    gap: 1.5rem;
+  }
+  .platformSpace {
+    gap: 1rem;
+  }
+  .itemListingParent {
+    gap: 1.313rem;
+  }
+  .experienceWrapper {
+    flex-wrap: wrap;
+  }
+  .iphone13Pro {
+    max-width: 9rem;
+  }
+  .coreItem {
+    gap: 1.5rem;
+    padding: 2rem 1rem;
+  }
+  .n72 {
+    font-size: 6rem;
+    line-height: 7.5rem;
+  }
+  .takeTheFull {
+    font-size: 2rem;
+    line-height: 2.375rem;
+    width: 100%;
+  }
+  .navigationBelt {
+    gap: 1.25rem;
+  }
+}
+
+
+
+

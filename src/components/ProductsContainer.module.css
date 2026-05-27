@@ -1,0 +1,240 @@
+.productsContainer {
+  width: 100%;
+  background-color: var(--black);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding: 6.875rem 5rem;
+  box-sizing: border-box;
+  gap: 4rem;
+  flex-wrap: wrap;
+}
+
+.offeringsIcon {
+  height: 28.838rem;
+  width: 40.731rem;
+  max-width: 100%;
+  position: relative;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.efficiencyFeatures,
+.efficiencySolutions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.efficiencySolutions {
+  flex: 1;
+  min-width: 18rem;
+  flex-shrink: 0;
+  text-align: left;
+  font-size: 1.688rem;
+  color: var(--white);
+  font-family: Archivo;
+}
+
+.efficiencyFeatures {
+  gap: 2.125rem;
+}
+
+.runAMore {
+  margin: 0;
+  width: 100%;
+  max-width: 30.956rem;
+  position: relative;
+  display: inline-block;
+}
+
+.essentials {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.875rem;
+  font-size: 1rem;
+}
+
+.whatYouWill {
+  position: relative;
+  line-height: 130%;
+  font-weight: 600;
+}
+
+.serviceDetails,
+.services {
+  display: flex;
+  align-items: flex-start;
+}
+
+.services {
+  justify-content: center;
+  gap: 1.812rem;
+  flex-wrap: wrap;
+}
+
+.serviceDetails {
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.detailsContainer {
+  width: 18.5rem;
+  max-width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.312rem;
+}
+
+.informationPanelIcon {
+  height: 1.963rem;
+  width: 1.875rem;
+  position: relative;
+}
+
+.customerOnBoarding {
+  flex: 1;
+  position: relative;
+  line-height: 130%;
+  opacity: 0.8;
+}
+
+.processDetail,
+.relationshipContent {
+  width: 16.563rem;
+  max-width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.312rem;
+}
+
+.relationshipContent {
+  align-items: center;
+  justify-content: center;
+}
+
+.balancesRequirement {
+  width: 16.563rem;
+  max-width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.312rem;
+  font-size: 1.688rem;
+}
+
+.balancesRequirementInner {
+  display: none;
+}
+
+.frameWrapper {
+  display: none;
+}
+
+.achieveWorkloadOptimizationParent,
+.frameParent {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+
+.frameParent {
+  gap: 7.5rem;
+}
+
+.achieveWorkloadOptimizationParent {
+  gap: 1.5rem;
+}
+
+.achieveWorkloadOptimization,
+.productsBuiltWith {
+  width: 28.069rem;
+  max-width: 100%;
+  position: relative;
+  line-height: 130%;
+  display: inline-block;
+}
+
+.productsBuiltWith {
+  width: 20.45rem;
+  font-size: 1rem;
+  opacity: 0.7;
+}
+
+.intelligentProcessingCapabilGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+  flex-shrink: 0;
+  color: transparent;
+}
+
+.interestCriteriaIcon {
+  height: 1.963rem;
+  width: 1.875rem;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.establishingCriteriaFor {
+  flex: 1;
+  position: relative;
+  font-size: 1rem;
+  line-height: 130%;
+  opacity: 0.8;
+  flex-shrink: 0;
+}
+
+@media screen and (max-width: 1024px) {
+  .productsContainer {
+    padding: 5rem 2.5rem;
+    gap: 3rem;
+  }
+  .offeringsIcon {
+    width: 100%;
+    max-width: 30rem;
+    height: auto;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .productsContainer {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 3rem 1.5rem;
+    gap: 2rem;
+  }
+  .offeringsIcon {
+    width: 100%;
+    max-width: 24rem;
+    height: auto;
+    align-self: center;
+  }
+  .efficiencySolutions {
+    width: 100%;
+  }
+  .services {
+    gap: 1rem;
+  }
+  .serviceDetails {
+    flex: 1;
+    min-width: 12rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .productsContainer {
+    padding: 2rem 1rem;
+    gap: 1.5rem;
+  }
+  .runAMore {
+    font-size: 1.375rem;
+    line-height: 1.75rem;
+  }
+  .offeringsIcon {
+    max-width: 100%;
+  }
+}
+

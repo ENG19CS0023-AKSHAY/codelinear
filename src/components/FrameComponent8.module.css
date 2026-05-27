@@ -1,0 +1,311 @@
+.studySpotlightParent {
+  width: 100%;
+  background-color: var(--black);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  padding: 2.7rem 5rem 8rem;
+  box-sizing: border-box;
+  gap: 4.5rem;
+  max-width: 100%;
+  text-align: center;
+  font-size: 3.313rem;
+  color: var(--white);
+  font-family: Archivo;
+}
+.studySpotlight {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: 0 22.812rem;
+}
+.ourCaseStudies {
+  margin: 0;
+  height: 4rem;
+  width: 28.956rem;
+  position: relative;
+  display: inline-block;
+  flex-shrink: 0;
+}
+.visualizationMatrix {
+  flex-direction: column;
+  gap: 2.081rem;
+}
+.presentableRegion,
+.visualizationMatrix {
+  display: flex;
+  align-items: flex-end;
+  max-width: 100%;
+}
+.caseContainer,
+.zoomerLogo {
+  overflow: hidden;
+  display: flex;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+.zoomerLogo {
+  border-radius: 18px;
+  background-color: #01141b;
+  align-items: flex-end;
+  padding: 1.593rem 0.75rem 1.937rem 1.5rem;
+  gap: 4.843rem;
+  flex-shrink: 0;
+  z-index: 2;
+  margin-left: -49.85rem;
+  position: relative;
+  text-align: left;
+  font-size: 0.75rem;
+  color: #2490bb;
+  font-family: "Chivo Mono Medium";
+}
+.caseContainer {
+  border-radius: 11.4px;
+  background-color: #07193c;
+  align-items: flex-start;
+  padding: 2.5rem 1.687rem;
+}
+.zoomLogoGrid {
+  width: 22.969rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-content: center;
+  gap: 1.5rem 5.625rem;
+}
+.socialMediaButtons {
+  height: 8.669rem;
+  width: 8.625rem;
+  position: relative;
+}
+.articleSpotlight {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: 0 0 1.531rem;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+.gettingStartedParent,
+.landingPosts,
+.landingPostsParent {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2.875rem;
+}
+.gettingStartedParent,
+.landingPosts {
+  gap: 0.5rem;
+}
+.gettingStartedParent {
+  width: 30rem;
+  gap: 0.687rem;
+}
+.gettingStarted {
+  position: relative;
+  line-height: 130%;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+.howWeHelp {
+  margin: 0;
+  width: 26.413rem;
+  position: relative;
+  color: var(--white);
+  display: inline-block;
+}
+.frameChild {
+  width: 6.688rem;
+  height: 0.813rem;
+  display: flex;
+  align-items: flex-start;
+}
+.frameItem {
+  padding: 0.625rem 11.437rem;
+}
+.callToActions,
+.coreFeaturesParent {
+  display: flex;
+  align-items: flex-start;
+  max-width: 100%;
+}
+.callToActions {
+  width: 50.475rem;
+  justify-content: center;
+  padding: 0 1.25rem;
+  box-sizing: border-box;
+}
+.coreFeaturesParent {
+  width: 39.319rem;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+.coreFeatures {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.937rem;
+  flex-shrink: 0;
+}
+.locationStructureIcon {
+  height: 2.625rem;
+  width: 2.625rem;
+  position: relative;
+  object-fit: contain;
+}
+.quickActions {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.481rem;
+}
+.circularDots {
+  height: 0.75rem;
+  width: 0.75rem;
+  position: relative;
+  border-radius: 50%;
+  border: 0 solid #0b4b63;
+  box-sizing: border-box;
+}
+.solidBar {
+  height: 0.744rem;
+  width: 2.375rem;
+  position: relative;
+  border-radius: 6px;
+  background-color: #0b4b63;
+}
+.locationStructureIcon2 {
+  height: 2.625rem;
+  width: 2.625rem;
+  position: relative;
+}
+.bottomDetails {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0.656rem 0 0;
+}
+@media screen and (max-width: 1350px) {
+  .studySpotlight {
+    padding-left: 11.375rem;
+    padding-right: 11.375rem;
+    box-sizing: border-box;
+  }
+  .zoomerLogo {
+    flex-wrap: wrap;
+  }
+  .articleSpotlight,
+  .caseContainer {
+    flex: 1;
+  }
+}
+@media screen and (max-width: 1125px) {
+  .studySpotlightParent {
+    height: auto;
+    padding-top: 1.75rem;
+    padding-bottom: 7.313rem;
+    box-sizing: border-box;
+  }
+  .zoomerLogo {
+    gap: 2.438rem;
+  }
+}
+@media screen and (max-width: 800px) {
+  .studySpotlightParent {
+    gap: 2.25rem;
+    padding: 2rem 1.5rem 4rem;
+    box-sizing: border-box;
+    align-items: stretch;
+  }
+  .studySpotlight {
+    padding: 0;
+    justify-content: flex-start;
+  }
+  .ourCaseStudies {
+    font-size: 2.625rem;
+    line-height: 3.188rem;
+    width: 100%;
+    height: auto;
+  }
+  .visualizationMatrix {
+    gap: 1.5rem;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .presentableRegion {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.5rem;
+  }
+  .zoomerLogo {
+    gap: 1.5rem;
+    margin-left: 0 !important;
+    flex-direction: column;
+    padding: 1.5rem;
+  }
+  .caseContainer {
+    width: 100%;
+    min-width: unset;
+  }
+  .articleSpotlight {
+    min-width: unset;
+    width: 100%;
+  }
+  .gettingStartedParent {
+    width: 100%;
+  }
+  .howWeHelp {
+    width: 100%;
+    font-size: 2.125rem;
+    line-height: 2.563rem;
+  }
+  .landingPostsParent {
+    gap: 1.438rem;
+  }
+  .callToActions {
+    width: 100%;
+    padding: 0;
+  }
+  .coreFeaturesParent {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+}
+@media screen and (max-width: 450px) {
+  .studySpotlightParent {
+    gap: 1.5rem;
+    padding: 1.5rem 1rem 3rem;
+    box-sizing: border-box;
+  }
+  .ourCaseStudies {
+    font-size: 2rem;
+    line-height: 2.375rem;
+  }
+  .zoomerLogo {
+    padding: 1.25rem 1rem;
+    padding-bottom: 1.25rem;
+    box-sizing: border-box;
+  }
+  .caseContainer {
+    padding: 1.5rem 1rem;
+  }
+  .zoomLogoGrid {
+    gap: 2rem;
+    width: 100%;
+  }
+  .howWeHelp {
+    font-size: 1.625rem;
+    line-height: 1.938rem;
+  }
+  .coreFeaturesParent {
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    width: 100%;
+  }
+}
+
+
+
